@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html>
+    <head>
+       
+    <body background="money.png"></body> 
+   <meta charset="utf-8">
+   <meta http-equiv="X-UA-compatible"content="IE=edge"> 
+   <title>money converter</title>
+   <meta name="viewport"content="windth=device-width,initial-scale=1">
+   
+   <style>
+    
+     *{
+margin: 15px;
+padding: 0px;
+    }
+    .main{
+        background:linear-gradient(rgba(0,0,0,1)70px,rgb(8, 8, 8)30px);
+        padding: 0px;
+        width: 800px;
+        margin-left: 300px;
+    }
+    @keyframes main{
+
+    }
+    h1{
+        color: #fff;
+        margin-left: 250px;
+        margin-top: 50px;
+    }
+    .main h3{
+        color: #fff;
+        margin-left: 200px;
+    }
+    .action{
+        margin-top: 50px;
+        background: #fff;
+        color: rgb(200, 243, 10);
+        width: 600px;
+        text-align: center;
+        margin-left: 100px;
+        display: flex;
+    }
+    label{
+        color: black;
+        font-weight: bold;
+    }
+    button{
+        height: 40px;
+        width: 100px;
+        border-radius: 5px;
+        background: white;
+        font-weight: bold;
+        color: black;
+        box-shadow: 10px 10px 5px;   
+    }
+   button:hover{
+    font-size: 17px;
+    font-weight: bold;
+   }
+   fieldset{
+    height: 40px;
+    width: 100px;
+    border: none;
+    border-bottom: 1px solid skyblue;
+   }
+ .action_2{
+    background:skyblue;
+    color: blue;
+    width: 600px;
+    text-align: center;
+    margin-left: 100px;
+    display: flex;
+    margin-top: -15px;
+ }
+ .res{
+    float: right;
+    margin-left: 300px;
+    font-size: 25px;
+    font-weight: bold;
+    width: 190px;
+    
+ }
+ .amount input{
+    height: 40px;
+    border: none;
+    font-size: 25px;
+    font-weight: bold;
+    width:190px;
+    border-bottom: 1px solid rgb(151, 212, 245);
+ }
+select{
+    height: 40px;  
+    border: none;  
+ }
+
+ </style>
+ </head>
+ <body>   
+    <div class="main">
+     <div style="height: 20px;"></div>
+     <h1> <font color="skyblue">XYZ-COMPANY</h1></font>
+     <h3><font color="limewater">CURRANCY EXCHANGE PLATFORM</h3></font>
+     <div class="action">
+     <div class="amount">
+      <label for ="">amount</label><br>
+      <input type="number"id="var">
+      </div>
+      <div class="from">
+        <label for ="">from</label><br>
+        <select name =""id="">
+            <option value="">USD</option>
+            <option value="">EUR</option>
+            <option value="">RWANDA</option>
+            </select>
+        </div>
+        <div class="to">
+         <label for>to</label><br>
+         <select name=""id="">
+            <option value="">RWANDA-rfw</option>
+            <option value="">USD-S </option>
+            <option value="">EUR</option>
+            </select>
+            </div>
+            </div>
+            <div class="action_2">
+             <div class="btn">
+                <button onclick="money()">converter</button>
+                </div>
+                <div class="res">
+                    <label for="">result</label>
+                    <fieldset id="result"></fieldset>
+                    </div>
+                    </div>
+                     
+                    <script>
+                    function money(){
+                        var a =  document.getElementById("var").value;
+                        var b =  1300;
+                        var c = a*b;         
+                        document.getElementById("result").innerHTML =c;
+                    } 
+   
+                   </script>
+                    </body>
+                    </html>   
+
+
+
+   
+
+
+    
+    
+    
+   
+    
